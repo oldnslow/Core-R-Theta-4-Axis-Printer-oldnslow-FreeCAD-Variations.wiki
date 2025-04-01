@@ -1,7 +1,7 @@
-Welcome
-Acquire Components
-Download files
-Printing
-Assembly
-Firmware
+Welcome  
+Acquire Components  
+Download files  
+Printing  
+Assembly  
+Firmware  
 
