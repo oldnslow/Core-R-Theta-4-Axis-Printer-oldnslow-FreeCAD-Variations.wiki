@@ -3,7 +3,7 @@
 [Download Files from GitHub](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Download-Files-from-GitHub)  
 [Printed Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Printed-Components)  
 [Assembly Instructions](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Assembly-Instructions)  
-Wiring Diagrams  
+[Wiring Diagrams and Details](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Wiring-Diagrams-and-Details)  
 [Firmware Installation](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Firmware-Installation)  
 Testing  
 Slicing  
