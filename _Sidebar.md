@@ -4,8 +4,8 @@ Download files
 Printing  
 Assembly
 Wiring  
-Firmware
-Testing
-Slicing
-Printing  
+Firmware  
+Testing  
+Slicing  
+Printing    
 
