@@ -2,6 +2,10 @@ Welcome
 Acquire Components  
 Download files  
 Printing  
-Assembly  
-Firmware  
+Assembly
+Wiring  
+Firmware
+Testing
+Slicing
+Printing  
 
