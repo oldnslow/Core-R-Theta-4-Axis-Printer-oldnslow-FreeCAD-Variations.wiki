@@ -1,7 +1,7 @@
-[Welcome](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki)  
+[Home](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki)  
 [Purchased Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Acquire-Components)  
 [Download Files from GitHub](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Download-Files-from-GitHub)  
-Print Components  
+Printed Components  
 Assembly  
 Wiring  
 Firmware  
