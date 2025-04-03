@@ -12,6 +12,13 @@
 &nbsp;This firmware installation video from Mellow 3D provides a useful overview of the process to get yourself oriented (or just follow along and ignore the blather below).
 
 ### Step 1
-&nbsp;&nbsp;Navigate to [Team Gloomy GitHub Wiki](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi.html)  
-&nbsp;&nbsp;Format SD Card
+&nbsp;Navigate to [Team Gloomy GitHub Wiki](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi.html)  
+&nbsp;&nbsp;You should find yourself here:
+
+![Connect Fly E3 Pro v3 via WiFi RRF 3 5 0 Annotated](https://github.com/user-attachments/assets/2fc37aba-29e4-4fb9-94b3-cfbb6e9adafe)
+&nbsp;
+
+Note the board specific firmware name and use the link for the **Most Recent Stable Release**
+
+![Link to Stable Release](https://github.com/user-attachments/assets/11c197a0-0040-4f88-9bea-8f3ec0ec9097)
 
