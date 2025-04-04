@@ -1,11 +1,15 @@
-[Home](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki)  
-[Purchased Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Acquire-Components)  
-[Download Files from GitHub](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Download-Files-from-GitHub)  
-[Printed Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Printed-Components)  
-[Assembly Instructions](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Assembly-Instructions)  
-[Wiring Diagrams and Details](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Wiring-Diagrams-and-Details)  
-[Firmware and Configuration](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Firmware-Installation)  
-Testing  
-Slicing  
-First Prints   
+[**Home**](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki)  
+**Variation 1**  
+&nbsp;&nbsp;Build Guide  
+&nbsp;&nbsp;&nbsp;&nbsp;[Purchased Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Acquire-Components)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Download Files from GitHub](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Download-Files-from-GitHub)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Printed Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Printed-Components)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Assembly Instructions](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Assembly-Instructions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Wiring Diagrams and Details](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Wiring-Diagrams-and-Details)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Firmware and Configuration](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Firmware-Installation)  
+&nbsp;&nbsp;&nbsp;&nbsp;Testing and Tuning 
+&nbsp;&nbsp;&nbsp;&nbsp;Slicing  
+&nbsp;&nbsp;&nbsp;&nbsp;First Prints   
+
+**Variation 2**
 
