@@ -2,8 +2,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**Note: To open the websites shown below in a new tab in your browser use the middle mouse button instead of the left.**_  
 
 __Jumper Placement__  
-&nbsp; We first need to understand how the axis Drive Numbers (an element of RRFfirmware) are related to the X, Y, Z, E0 and E1 drive labelling on the Fly E3 v3 board (a design choice of Team Gloomy).  
-&nbsp; Navigate to the [Team Gloomy Pin Names Wiki page](https://teamgloomy.github.io/fly_e3_pro_pins_3_5.html)     
+p{
+We first need to understand how the axis Drive Numbers (an element of RRFfirmware) are related to the X, Y, Z, E0 and E1 drive labelling on the Fly E3 v3 board (a design choice of Team Gloomy).  
+&nbsp; Navigate to the [Team Gloomy Pin Names Wiki page](https://teamgloomy.github.io/fly_e3_pro_pins_3_5.html) }    
 
 
 
