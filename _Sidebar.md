@@ -1,7 +1,7 @@
 [**Home**](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki)  
 **Variation 0 - Original jyjblrd**  
 &nbsp;&nbsp;Build Guide  
-&nbsp;&nbsp;&nbsp;&nbsp;[Purchased Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Acquire-Components)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Acquire Components - BOM](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Acquire-Components)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Download Files from GitHub](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Download-Files-from-GitHub)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Printed Components](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Printed-Components)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Mechanical Assembly](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer/wiki/Assembly-Instructions)  
