@@ -1,15 +1,36 @@
-### Process Overview for Fly E3 Pro V3.0 RepRapFirmare (RRF) 3.5.0 and Onwards
+### Setup process for Fly E3 Pro V3.0 RepRapFirmare (RRF) 3.5.0 and Onwards
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**Note: To open the websites shown below in a new tab in your browser use the middle mouse button instead of the left.**_  
 
+Additional help for RRF on the Fly E3 Pro v3 and RRF is available from Team Gloomy and general Duet 3D forum has a wealth of information on RRF.  See [getting support on the Team Gloomy Wiki](https://teamgloomy.github.io/support.html):
 
-&nbsp;Detailed instructions will be followed from the [Team Gloomy GitHub Wiki](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi.html) and other sites as indicated below.
+Review the [Getting Started page](https://teamgloomy.github.io/getting_started.html), There are essentially five "firmware" elements required:
+
+1. Motion control firmware for the STM microcontroller - the firmware.bin file specific to the Fly E3 Pro v3  
+1. Communication firmware for the ESP 32 microcontroller - the WiFiModule_esp32.bin file  
+1. Webpage firmware to interface to the Fly board - the DuetWebControl-SD.zip folder  
+1. A series of text files containing RRF gcodes which configure various aspects of the RRF to support the Core-R-$\Theta$ functionality - the .g files 
+1. A text file that configures the Team Gloomy port of RRF for the Fly E3 Pro v3 board
+Items 4 and 5 are collectively referred to as the reprap firmware config and are sourced from the Core-R-$\Theta$ repository rather then generated from the Team Gloomy configuration tool.  
+It is important to become familiar with the .g files in order to understand, troubleshoot, tune and customize your printer.  The [Duet3D Gcode Directory](https://docs.duet3d.com/en/User_manual/Reference/Gcodes) is an invaluable resource!  
+ 
+To turn the Fly board into a Core-R-$\Theta$ printer controller we need to work through a few steps: 
+1. Find and download the files 
+1. Assemble items 1 -5 into a directory with a specific structure
+1. Format a micro SD card of 32GB or less to a FAT file format
+1. Load the contents of the directory onto the SD card
+1. Physically setup the Fly board with jumpers
+1. Flash firmware to the Fly board with a serial terminal
+1. Configure the WiFi connection
+
+Note Steps 1 and 2 can be bypassed by downloading the contents of Fly E3 Pro v3 Core-R-Theta v0 folder from the repository. However is a useful exercise to perform these steps yourself to aid understanding what makes your printer tick.
+
 &nbsp;Gather the following components:  
 &nbsp;&nbsp;Mainboard  
 &nbsp;&nbsp;USB C Cable  
 &nbsp;&nbsp;Power Source  
 &nbsp;&nbsp;micro SD card - see bill of materials for requirements
 
-&nbsp;As well as the hardware, an SD card format software and terminal software will be required.  
+&nbsp;As well as the hardware, a SD card format software and terminal software will be required.  
 &nbsp;This firmware installation video from Mellow 3D provides a useful overview of the process to get yourself oriented (or just follow along and ignore the blather below).
 
 ### Step 1
