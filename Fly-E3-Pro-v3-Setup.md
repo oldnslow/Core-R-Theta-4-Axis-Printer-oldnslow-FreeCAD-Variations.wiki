@@ -16,11 +16,11 @@ Review the [Getting Started page](https://teamgloomy.github.io/getting_started.h
 1. Motion control firmware for the STM microcontroller - the firmware.bin file specific to the Fly E3 Pro v3  
 1. Communication firmware for the ESP 32 microcontroller - the WiFiModule_esp32.bin file  
 1. Webpage firmware to interface to the Fly board - the DuetWebControl-SD.zip folder  
-1. A series of text files containing RRF gcodes which configure various aspects of the RRF to support the Core-R-$\Theta$ functionality - the .g files 
+1. A series of text files containing RRF gcodes which configure various aspects of the RRF to support the Core-R-Theta functionality - the .g files 
 1. A text file that configures the Team Gloomy port of RRF for the Fly E3 Pro v3 board
 
 
-Items 4 and 5 are collectively referred to as the reprap firmware config and are sourced from the Core-R-$\Theta$ repository rather then generated from the Team Gloomy configuration tool.  
+Items 4 and 5 are collectively referred to as the reprap firmware config and are sourced from the Core-R-Theta repository rather then generated from the Team Gloomy configuration tool.  
 It is important to become familiar with the .g files in order to understand, troubleshoot, tune and customize your printer.  The [Duet3D Gcode Directory](https://docs.duet3d.com/en/User_manual/Reference/Gcodes) is an invaluable resource!  
  
 To turn the Fly board into a Core-R-$\Theta$ printer controller we need to work through a few steps: 
@@ -55,7 +55,7 @@ We first need to understand how the axis Drive Numbers (an element of RRFfirmwar
 
 
 
-Now we need to see how the ___RRFfirmware___ has been ___configured___ for the ___Core-R-$\Theta$ printer___ (a design choice of jyjblrd) in order to see how the Drive Numbers are related to the C, Z, X and B axes used by the Core-R-$\Theta$ and its extruder as well as how the endstops and fans are setup.  The configuration is defined by the .g text files in the sys folder in the SD Card directory we just made and can also be found in the reprap firmware config folder in the github repository.
+Now we need to see how the ___RRFfirmware___ has been ___configured___ for the ___Core-R-$\Theta$ printer___ (a design choice of jyjblrd) in order to see how the Drive Numbers are related to the C, Z, X and B axes used by the Core-R-Theta and its extruder as well as how the endstops and fans are setup.  The configuration is defined by the .g text files in the sys folder in the SD Card directory we just made and can also be found in the reprap firmware config folder in the github repository.
 
 In __to4axis.g__ find M584  
 `M584 C0 Z4 X1 B2 E3 S0                                                    ; set drive mapping 4 axis.`  
