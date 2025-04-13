@@ -1,7 +1,15 @@
 ### Setup process for Fly E3 Pro V3.0 RepRapFirmare (RRF) 3.5.0 and Onwards
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**Note: To open the websites shown below in a new tab in your browser use the middle mouse button instead of the left.**_  
 
-Additional help for RRF on the Fly E3 Pro v3 and RRF is available from Team Gloomy and general Duet 3D forum has a wealth of information on RRF.  See [getting support on the Team Gloomy Wiki](https://teamgloomy.github.io/support.html):
+Additional help for RRF on the Fly E3 Pro v3 and RRF is available from Team Gloomy and general Duet 3D forum has a wealth of information on RRF.  See [getting support on the Team Gloomy Wiki](https://teamgloomy.github.io/support.html)
+
+There are also videos which, although dated and do not exactly match the current process, have useful insights.
+
+
+[Mellow 3D](https://youtu.be/C30FYN1qxyc?si=SUe-VbWj-v-vDIg4)  
+[Team Gloomy](https://youtu.be/d9TpCkp6qHQ?si=KH-akil8po1uRdMV)   
+[Teaching Tech](https://youtu.be/TAT532vIVzU?si=vEi8Pj4hK_bBLj4P)  
+
 
 Review the [Getting Started page](https://teamgloomy.github.io/getting_started.html), There are essentially five "firmware" elements required:
 
@@ -10,6 +18,8 @@ Review the [Getting Started page](https://teamgloomy.github.io/getting_started.h
 1. Webpage firmware to interface to the Fly board - the DuetWebControl-SD.zip folder  
 1. A series of text files containing RRF gcodes which configure various aspects of the RRF to support the Core-R-$\Theta$ functionality - the .g files 
 1. A text file that configures the Team Gloomy port of RRF for the Fly E3 Pro v3 board
+
+
 Items 4 and 5 are collectively referred to as the reprap firmware config and are sourced from the Core-R-$\Theta$ repository rather then generated from the Team Gloomy configuration tool.  
 It is important to become familiar with the .g files in order to understand, troubleshoot, tune and customize your printer.  The [Duet3D Gcode Directory](https://docs.duet3d.com/en/User_manual/Reference/Gcodes) is an invaluable resource!  
  
@@ -31,18 +41,10 @@ Note Steps 1 and 2 can be bypassed by downloading the contents of Fly E3 Pro v3 
 &nbsp;&nbsp;micro SD card - see bill of materials for requirements
 
 &nbsp;As well as the hardware, a SD card format software and terminal software will be required.  
-&nbsp;This firmware installation video from Mellow 3D provides a useful overview of the process to get yourself oriented (or just follow along and ignore the blather below).
 
 ### Step 1
-&nbsp;Navigate to [Team Gloomy GitHub Wiki](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi.html)  
-&nbsp;&nbsp;You should find yourself here:
+Create a directory to collect everything - for these instructions we are going to use My Folder for _Core-R-Theta-4-Axis-Printer Files_ plonked right on the C drive root
 
-![Connect Fly E3 Pro v3 via WiFi RRF 3 5 0 Annotated](https://github.com/user-attachments/assets/2fc37aba-29e4-4fb9-94b3-cfbb6e9adafe)
-&nbsp;
-
-Note the board specific firmware name and use the link for the **Most Recent Stable Release**
-
-![Link to Stable Release](https://github.com/user-attachments/assets/11c197a0-0040-4f88-9bea-8f3ec0ec9097)
 
 __Jumper Placement__  
 We first need to understand how the axis Drive Numbers (an element of RRFfirmware) are related to the X, Y, Z, E0 and E1 ___drive connections and labelling___ on the Fly E3 v3 board (a design choice of Team Gloomy).  
