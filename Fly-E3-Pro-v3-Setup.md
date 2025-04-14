@@ -55,6 +55,8 @@ Create a directory to collect everything - for these instructions we are going t
 Navigate from the Wiki to the repository main page (if you middle click you can keep the Wiki tab open)
 ![01 Oldnslow Repository Navigate to Main Page from Wiki Annotated](https://github.com/user-attachments/assets/ad8e4d48-c0ae-4711-9e4c-c125c4968f5e)
 
+
+
 You should find yourself here and can click the Wiki icon to go back
 ![02 Oldnslow Repository Main Annotated](https://github.com/user-attachments/assets/07ec5458-8e0d-42bd-b921-9c865de927c8)
 
@@ -102,7 +104,8 @@ Finally, open the sys folder to verify contents which should look something like
 See the Team Gloomy [Fly-E3-Pro-v3 General Information](https://teamgloomy.github.io/fly_e3_pro_v3_general_3_5.html) page for information pertaining to this step.  In particular note the need for jumpers on the Z2 labelled drive for single motor applications and the use of jumpers on the Diag pins of axis which will have sensorless homing.
 
 We first need to understand how the axis Driver Numbers generically used by RRF are physically related to the X, Y, Z, E0 and E1 ___stepper motor driver connections and labelling___ on the Fly E3 v3 board (a design choice of Team Gloomy).  Which we can see by navigating to the [Team Gloomy Pin Names Wiki page](https://teamgloomy.github.io/fly_e3_pro_pins_3_5.html).
- ![Team Gloomy Pin Names](https://github.com/user-attachments/assets/5e0d8ffa-60df-4885-9661-d5457d2ecf7b)
+ 
+![Team Gloomy Pin Names Annotated](https://github.com/user-attachments/assets/bd682659-9349-4ad3-8958-af5a842d322f)
 
 Now we need to see how the ___RRF___ has been ___configured___ for the ___Core-R-&theta; printer___ (a design choice of jyjblrd) in order to see how the Driver Numbers are related to the C, Z, X and B axes used by the Core-R-Theta and its extruder as well as how the endstops and fans are setup.  The configuration is defined by the .g text files in the sys folder in the SD Card directory we just made and can also be found in the reprap firmware config folder in the github repository.
 
