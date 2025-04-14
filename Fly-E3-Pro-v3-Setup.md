@@ -52,6 +52,8 @@ As we need some information from the reprap system config files in order to know
 Create a directory to collect everything - for these instructions we are going to use __My Folder for Core-R-Theta-4-Axis-Printer Files__ plonked right on the C drive root.  
 ![00 My Folder for on C Root Annotated](https://github.com/user-attachments/assets/6251af6b-dd38-4bc9-af91-01b18552034e)  
 
+
+
 Navigate from the Wiki to the repository main page (if you middle click you can keep the Wiki tab open)
 ![01 Oldnslow Repository Navigate to Main Page from Wiki Annotated](https://github.com/user-attachments/assets/ad8e4d48-c0ae-4711-9e4c-c125c4968f5e)
 
@@ -63,11 +65,17 @@ You should find yourself here and can click the Wiki icon to go back
 The easiest way to get the files is to download the whole repository as a ZIP file by left clicking the green Code Button
 ![03 Oldnslow Repository Code Annotated](https://github.com/user-attachments/assets/82d70c11-8306-4594-938f-cefc9777ab20)
 
+
+
 We can now click Download ZIP and for these instructions we will download the ZIP to our download directory
 ![04 Repository Download Zip to Download Folder File Explorer Annotated](https://github.com/user-attachments/assets/facdf64b-3e3f-43fe-b6d3-9e89547b729b)
 
+
+
 Navigate to the downloaded repository ZIP file and click Extract All
 ![06 Repository Select Zip File to Extract Explorer Annotate](https://github.com/user-attachments/assets/7477ae0d-2562-4487-bf57-bea98aceccd3)
+
+
 
 Click Browse to select a destination folder
 ![07 Repository Extract Browse Annotated](https://github.com/user-attachments/assets/d4860298-935d-4374-bf4c-4db63d8496ff)
@@ -75,31 +83,46 @@ Click Browse to select a destination folder
 and navigate to My Folder for Core-R-Theta-4-Axis-Printer Files, select it and click Select Folder
 ![08 Repository Extract Select Folder Annotated](https://github.com/user-attachments/assets/f57db812-a8d4-4313-9f64-83ce1b3967a9)
 
+
+
 Click Extract to transfer the repository to My Folder for Core-R-Theta-4-Axis-Printer Files
 ![09 Repository Extract Annotated](https://github.com/user-attachments/assets/e4a074e7-56b3-41c9-a74e-db9a5e686a01)
 
+
+
 Open extracted folder to verify that files were successfully extracted - should look something like this
 ![10 Repository Open Extracted Folder to Confirm Files Annotated](https://github.com/user-attachments/assets/0cdbc70d-e097-4119-a5d9-de482ce7160c)
+
+
 
 
 ### Step 2 - Begin assembling the files required for the Fly board SD Card - starting with the ___reprap firmware config___ files
 First navigate back to My Folder for Core-R-Theta-4-Axis-Printer Files directory
 ![01 SD Card Select My Folder Annotated](https://github.com/user-attachments/assets/7eedfdd8-f1e8-4223-9890-8b232b3998c6)  
 
+
+
 Then create a new folder in this directory named __SD Folder__
 ![02 SD Card Create SD Card Folder Annotated](https://github.com/user-attachments/assets/275db12b-a15d-4e97-b59f-968a39718a35)
+
+
 
 Select the reprap firmware config folder from the My Folder for Core-R-Theta-4-Axis-Printer Files and copy it into the SD Folder
 ![03 SD Card Copy reprap firmware config to SD Card Folder  Annotatedpng](https://github.com/user-attachments/assets/069cdaaf-e333-43ff-8a89-7ed44a61dcfe)
 
 
+
+
 Now, ___in the SD Card Folder___, select the reprap firmware config folder, right click and rename it to __sys__
 ![04 SD Card Rename reprap firmware config to sys](https://github.com/user-attachments/assets/7ecd6ded-f2d3-4907-a14b-533422ee6afe)
+
+
 
 Finally, open the sys folder to verify contents which should look something like this:
 ![05 SD Card Verify Contents of sys Folder to sys Annotated](https://github.com/user-attachments/assets/506fbde3-4cee-4e93-aa29-c4a4c6558a0c)
 
-### Step 3 Install Jumpers and Heat Sinks on Fly Board  
+
+### Step 3 Install Jumpers, Heat Sinks, Fan Mosfets and Antenna on Fly E3 Pro v3 Antenna Board  
 
 See the Team Gloomy [Fly-E3-Pro-v3 General Information](https://teamgloomy.github.io/fly_e3_pro_v3_general_3_5.html) page for information pertaining to this step.  In particular note the need for jumpers on the Z2 labelled drive for single motor applications and the use of jumpers on the Diag pins of axis which will have sensorless homing.
 
@@ -107,10 +130,12 @@ We first need to understand how the axis Driver Numbers generically used by RRF 
  
 ![Team Gloomy Pin Names Annotated](https://github.com/user-attachments/assets/bd682659-9349-4ad3-8958-af5a842d322f)
 
+
+
 Now we need to see how the ___RRF___ has been ___configured___ for the ___Core-R-&theta; printer___ (a design choice of jyjblrd) in order to see how the Driver Numbers are related to the C, Z, X and B axes used by the Core-R-Theta and its extruder as well as how the endstops and fans are setup.  The configuration is defined by the .g text files in the sys folder in the SD Card directory we just made and can also be found in the reprap firmware config folder in the github repository.
 
 
-From the SD Card sys folder, and locate the to4axes.g and config.g files
+In the SD Card **sys** folder, locate the to4axes.g and config.g files
 ![01 SD Card to4axis and config annotated](https://github.com/user-attachments/assets/864318f3-5f00-4aeb-b454-d18057e876ae)
 
 
@@ -142,5 +167,35 @@ Noting that, as the B-axis is driven from a single motor, the Z2 labelled pins o
 (a [pdf version is available from the repository](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer-oldnslow-FreeCAD-Variations/blob/main/Board%20Setup%20Fly%20E3%20Pro%20v3%20Core-R-Theta%20v0%20jyjblrd%20Original.pdf)).
 ![Board Setup Fly E3 Pro v3 CRT v0](https://github.com/user-attachments/assets/d60a5a30-7a0f-434e-acfb-ab24ec2fcf65)
  
+
+
+Install jumpers, stepper motor driver heat sinks and fan mosfets (orientation does not matter) as shown below:
+![04 Fly E3 Pro v3 Jumpers Heat Sinks and MosFet Annotated](https://github.com/user-attachments/assets/e7cd9d21-e76d-4e55-927e-1e4db68309bf)
+
+
+
+and finally the antenna
+![05 Fly E3 Pro v3 Antenna](https://github.com/user-attachments/assets/d858a1f4-dfa5-42c8-b562-b37d5a4f7965)
+
+
+
+### Step 4 Obtain the Team Gloomy RRF and WiFi firmware for the Fly board
+
+
+
+### Step 5 Obtain the Duet Web Control firmware for the Fly board
+
+
+### Step 6 Complete the SD Card
+
+
+### Step 7 Connect to the Fly board
+
+
+### Step 8 Flash firmware to the Fly board
+
+
+### Step 9 Setup the Wifi
+
 
 
