@@ -24,7 +24,7 @@ Review the [Getting Started page](https://teamgloomy.github.io/getting_started.h
 Items 4 and 5 are collectively referred to as the reprap firmware config and are sourced from the Core-R-&theta; repository rather then generated from the Team Gloomy configuration tool.  
 It is important to become familiar with the .g files in order to understand, troubleshoot, tune and customize your printer.  The [Duet3D Gcode Directory](https://docs.duet3d.com/en/User_manual/Reference/Gcodes) is an invaluable resource!  
  
-To turn the Fly board into a Core-R-$\Theta$ printer controller we need to work through a few steps: 
+To turn the Fly board into a Core-R-&theta; printer controller we need to complete a few tasks: 
 1. Find and download the files 
 1. Assemble items 1 -5 into a directory with a specific structure
 1. Format a micro SD card of 32GB or less to a FAT file format
@@ -33,7 +33,7 @@ To turn the Fly board into a Core-R-$\Theta$ printer controller we need to work 
 1. Flash firmware to the Fly board with a serial terminal
 1. Configure the WiFi connection
 
-Note: Steps 1 and 2 can be bypassed by downloading the contents of SD Card Fly E3 Pro v3 Core-R-Theta v0 folder from the repository. However it is a useful exercise to perform these steps yourself to aid in understanding what makes your printer tick.
+Note: Items 1 and 2 can be bypassed by downloading the contents of SD Card Fly E3 Pro v3 Core-R-Theta v0 folder from the repository. However it is a useful exercise to work through these yourself to aid in understanding what makes your printer tick.
 
 &nbsp;Gather the following components:  
 &nbsp;&nbsp;Mainboard  
