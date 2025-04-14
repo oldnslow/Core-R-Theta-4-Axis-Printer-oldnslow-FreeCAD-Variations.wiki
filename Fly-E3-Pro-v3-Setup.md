@@ -1,10 +1,11 @@
 ### Setup process for Fly E3 Pro V3.0 RepRapFirmare (RRF) 3.5.0 and Onwards
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**Note: To open the websites shown below in a new tab in your browser use the middle mouse button instead of the left.**_  
 
-Additional help for RRF on the Fly E3 Pro v3 and RRF is available from Team Gloomy and general Duet 3D forum has a wealth of information on RRF.  See [getting support on the Team Gloomy Wiki](https://teamgloomy.github.io/support.html)
+These instructions will hopefully lead you to success even if you have never accessed something from GitHub before!
+
+Additional help on the Fly E3 Pro v3 and RepRap Firmware (RRF) is available from [Team Gloomy](https://teamgloomy.github.io/support.html) and Duet [3D Forum](https://forum.duet3d.com/) has a wealth of RFF information.
 
 There are also videos which, although dated and do not exactly match the current process, have useful insights.
-
 
 [Mellow 3D](https://youtu.be/C30FYN1qxyc?si=SUe-VbWj-v-vDIg4)  
 [Team Gloomy](https://youtu.be/d9TpCkp6qHQ?si=KH-akil8po1uRdMV)   
@@ -32,7 +33,7 @@ To turn the Fly board into a Core-R-$\Theta$ printer controller we need to work 
 1. Flash firmware to the Fly board with a serial terminal
 1. Configure the WiFi connection
 
-Note Steps 1 and 2 can be bypassed by downloading the contents of SD Card Fly E3 Pro v3 Core-R-Theta v0 folder from the repository. However it is a useful exercise to perform these steps yourself to aid understanding what makes your printer tick.
+Note: Steps 1 and 2 can be bypassed by downloading the contents of SD Card Fly E3 Pro v3 Core-R-Theta v0 folder from the repository. However it is a useful exercise to perform these steps yourself to aid in understanding what makes your printer tick.
 
 &nbsp;Gather the following components:  
 &nbsp;&nbsp;Mainboard  
@@ -45,33 +46,88 @@ Note Steps 1 and 2 can be bypassed by downloading the contents of SD Card Fly E3
 There is also a handy [Serial Port Notifier](https://helmpcb.com/software/serial-port-monitor) tool which will let you know if the Fly board is recognized by your PC and which serial port it is on without having to navigate to the Device Manager.
  
 
-### Step 1
-Create a directory to collect everything - for these instructions we are going to use __My Folder for Core-R-Theta-4-Axis-Printer Files__ plonked right on the C drive root.
+### Step 1 - Get files from the Core-R-Theta-4-Axis-Printer GitHub repository
+As we need some information from the reprap system config files in order to know how to setup jumpers on the Fly board we will start with those.
+
+Create a directory to collect everything - for these instructions we are going to use __My Folder for Core-R-Theta-4-Axis-Printer Files__ plonked right on the C drive root.  
+![00 My Folder for on C Root Annotated](https://github.com/user-attachments/assets/6251af6b-dd38-4bc9-af91-01b18552034e)  
+
+Navigate from the Wiki to the repository main page (if you middle click you can keep the Wiki tab open)
+![01 Oldnslow Repository Navigate to Main Page from Wiki Annotated](https://github.com/user-attachments/assets/ad8e4d48-c0ae-4711-9e4c-c125c4968f5e)
+
+You should find yourself here and can click the Wiki icon to go back
+![02 Oldnslow Repository Main Annotated](https://github.com/user-attachments/assets/07ec5458-8e0d-42bd-b921-9c865de927c8)
+
+The easiest way to get the files is to download the whole repository as a ZIP file by left clicking the green Code Button
+![03 Oldnslow Repository Code Annotated](https://github.com/user-attachments/assets/82d70c11-8306-4594-938f-cefc9777ab20)
+
+We can now click Download ZIP and for these instructions we will download the ZIP to our download directory
+![04 Repository Download Zip to Download Folder File Explorer Annotated](https://github.com/user-attachments/assets/facdf64b-3e3f-43fe-b6d3-9e89547b729b)
+
+Navigate to the downloaded repository ZIP file and click Extract All
+![06 Repository Select Zip File to Extract Explorer Annotate](https://github.com/user-attachments/assets/7477ae0d-2562-4487-bf57-bea98aceccd3)
+
+Click Browse to select a destination folder
+![07 Repository Extract Browse Annotated](https://github.com/user-attachments/assets/d4860298-935d-4374-bf4c-4db63d8496ff)
+
+and navigate to My Folder for Core-R-Theta-4-Axis-Printer Files, select it and click Select Folder
+![08 Repository Extract Select Folder Annotated](https://github.com/user-attachments/assets/f57db812-a8d4-4313-9f64-83ce1b3967a9)
+
+Click Extract to transfer the repository to My Folder for Core-R-Theta-4-Axis-Printer Files
+![09 Repository Extract Annotated](https://github.com/user-attachments/assets/e4a074e7-56b3-41c9-a74e-db9a5e686a01)
+
+Open extracted folder to verify that files were successfully extracted - should look something like this
+![10 Repository Open Extracted Folder to Confirm Files Annotated](https://github.com/user-attachments/assets/0cdbc70d-e097-4119-a5d9-de482ce7160c)
 
 
-__Jumper Placement__  
-We first need to understand how the axis Drive Numbers (an element of RRFfirmware) are related to the X, Y, Z, E0 and E1 ___drive connections and labelling___ on the Fly E3 v3 board (a design choice of Team Gloomy).  
-&nbsp; Navigate to the [Team Gloomy Pin Names Wiki page](https://teamgloomy.github.io/fly_e3_pro_pins_3_5.html)
+### Step 2 - Begin assembling the files required for the Fly board SD Card - starting with the ___reprap firmware config___ files
+First navigate back to My Folder for Core-R-Theta-4-Axis-Printer Files directory
+![01 SD Card Select My Folder Annotated](https://github.com/user-attachments/assets/7eedfdd8-f1e8-4223-9890-8b232b3998c6)  
+
+Then create a new folder in this directory named __SD Folder__
+![02 SD Card Create SD Card Folder Annotated](https://github.com/user-attachments/assets/275db12b-a15d-4e97-b59f-968a39718a35)
+
+Select the reprap firmware config folder from the My Folder for Core-R-Theta-4-Axis-Printer Files and copy it into the SD Folder
+![03 SD Card Copy reprap firmware config to SD Card Folder  Annotatedpng](https://github.com/user-attachments/assets/069cdaaf-e333-43ff-8a89-7ed44a61dcfe)
+
+
+Now, ___in the SD Card Folder___, select the reprap firmware config folder, right click and rename it to __sys__
+![04 SD Card Rename reprap firmware config to sys](https://github.com/user-attachments/assets/7ecd6ded-f2d3-4907-a14b-533422ee6afe)
+
+Finally, open the sys folder to verify contents which should look something like this:
+![05 SD Card Verify Contents of sys Folder to sys Annotated](https://github.com/user-attachments/assets/506fbde3-4cee-4e93-aa29-c4a4c6558a0c)
+
+### Step 3 Install Jumpers and Heat Sinks on Fly Board  
+
+See the Team Gloomy [Fly-E3-Pro-v3 General Information](https://teamgloomy.github.io/fly_e3_pro_v3_general_3_5.html) page for information pertaining to this step.  In particular note the need for jumpers on the Z2 labelled drive for single motor applications and the use of jumpers on the Diag pins of axis which will have sensorless homing.
+
+We first need to understand how the axis Driver Numbers generically used by RRF are physically related to the X, Y, Z, E0 and E1 ___stepper motor driver connections and labelling___ on the Fly E3 v3 board (a design choice of Team Gloomy).  Which we can see by navigating to the [Team Gloomy Pin Names Wiki page](https://teamgloomy.github.io/fly_e3_pro_pins_3_5.html).
+ ![Team Gloomy Pin Names](https://github.com/user-attachments/assets/5e0d8ffa-60df-4885-9661-d5457d2ecf7b)
+
+Now we need to see how the ___RRF___ has been ___configured___ for the ___Core-R-&theta; printer___ (a design choice of jyjblrd) in order to see how the Driver Numbers are related to the C, Z, X and B axes used by the Core-R-Theta and its extruder as well as how the endstops and fans are setup.  The configuration is defined by the .g text files in the sys folder in the SD Card directory we just made and can also be found in the reprap firmware config folder in the github repository.
+
+
+From the SD Card sys folder, and locate the to4axes.g and config.g files
+![01 SD Card to4axis and config annotated](https://github.com/user-attachments/assets/864318f3-5f00-4aeb-b454-d18057e876ae)
+
+
+
+Open __to4axis.g__  in any text editor and find [M584](https://docs.duet3d.com/User_manual/Reference/Gcodes#m584-set-drive-mapping) to see the drive mapping.
 
  
-![Team Gloomy Pin Names](https://github.com/user-attachments/assets/5e0d8ffa-60df-4885-9661-d5457d2ecf7b)
-
-
-
-Now we need to see how the ___RRFfirmware___ has been ___configured___ for the ___Core-R-&theta; printer___ (a design choice of jyjblrd) in order to see how the Drive Numbers are related to the C, Z, X and B axes used by the Core-R-Theta and its extruder as well as how the endstops and fans are setup.  The configuration is defined by the .g text files in the sys folder in the SD Card directory we just made and can also be found in the reprap firmware config folder in the github repository.
-
-In __to4axis.g__ find M584  
 `M584 C0 Z4 X1 B2 E3 S0                                                    ; set drive mapping 4 axis.`  
 
 
-Also in to4axis.g look for   
+Also in to4axis.g look for [M574](https://docs.duet3d.com/User_manual/Reference/Gcodes#m574-set-endstop-configuration) to see how the endstops are configured.
+
+ 
 `; Endstops`  
 `M574 X2 S3                                                              ; configure sensorless endstop for high end on X`    
 `M574 B1 S3                                                              ; configure sensorless endstop for low end on B`    
 `M574 Z1 S2                                                              ; configure Z-probe endstop for low end on Z`     
 This tells us which drives require jumpers on the Diag pins for sensorless homing.
 
-In __config.g__ we find the fan configuration:  
+In __config.g__ we find the [M950](https://docs.duet3d.com/User_manual/Reference/Gcodes#m950-create-heater-fan-spindle-led-strip-or-gpioservo-pin) and [M106](https://docs.duet3d.com/User_manual/Reference/Gcodes#m106-fan-on) gcodes which define the fan configuration:  
 `; Fans`  
 `M950 F0 C"fan1"                                            ; create fan 0 on pin fan0 and set its frequency`    
 `M106 P0 S0 H0 T50                                          ; set fan 0 value. Thermostatic control is turned on`    
@@ -80,7 +136,7 @@ In __config.g__ we find the fan configuration:
 So Fan0 is the hotend fan and Fan1 is the part cooling fan.  
 
 Noting that, as the B-axis is driven from a single motor, the Z2 labelled pins on the board need jumpers, the board setup can be summarized as shown below:  
-(a pdf version is available from the repository - Board Setup Fly E3 Pro v3 Core-R-Theta v0 jyjblrd Original.pdf)
+(a [pdf version is available from the repository](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer-oldnslow-FreeCAD-Variations/blob/main/Board%20Setup%20Fly%20E3%20Pro%20v3%20Core-R-Theta%20v0%20jyjblrd%20Original.pdf)).
 ![Board Setup Fly E3 Pro v3 CRT v0](https://github.com/user-attachments/assets/d60a5a30-7a0f-434e-acfb-ab24ec2fcf65)
  
 
