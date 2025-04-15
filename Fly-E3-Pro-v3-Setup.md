@@ -165,6 +165,9 @@ So Fan0 is the hotend fan and Fan1 is the part cooling fan.
 
 Noting that, as the B-axis is driven from a single motor, the Z2 labelled pins on the board need jumpers, the board setup can be summarized as shown below:  
 (a [pdf version is available from the repository](https://github.com/oldnslow/Core-R-Theta-4-Axis-Printer-oldnslow-FreeCAD-Variations/blob/main/Board%20Setup%20Fly%20E3%20Pro%20v3%20Core-R-Theta%20v0%20jyjblrd%20Original.pdf)).
+
+
+
 ![Board Setup Fly E3 Pro v3 CRT v0](https://github.com/user-attachments/assets/d60a5a30-7a0f-434e-acfb-ab24ec2fcf65)
  
 
@@ -179,23 +182,69 @@ and finally the antenna
 
 
 
-### Step 4 Obtain the Team Gloomy RRF and WiFi firmware for the Fly board
+### Step 4 Obtain the Team Gloomy RRF firmware for the Fly board
+
+There are many roamable roads on the way to Rome, the road presented below attempts to follow the [Team Gloomy Wiki](https://teamgloomy.github.io/index.html).  Note that, as we build up the SD Card, the RRF motion control firmware will wind up in a file called firmware.bin ___on the SD card root___ and the ESP32 Wifi firmware will be a file called WiFiModule_esp32.bin in a ___directory called firmware___ on the SD Card root.  Finally the DuetWebControl firmware files go into a directory called www on the SD Card root. 
 
 
 
-### Step 5 Obtain the Duet Web Control firmware for the Fly board
 
 
-### Step 6 Complete the SD Card
+
+Navigate to the [Connecting a Fly-E3-Pro-v3 via WiFi in RRF 3.5.0 Onwards](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi_3_5.html) page on the Team Gloomy Wiki.
 
 
-### Step 7 Connect to the Fly board
+__RRF Firmware__
+
+Under ___Downloading the board firmware___, click the latest stable firmware files link
 
 
-### Step 8 Flash firmware to the Fly board
+![01 Team Gloomy Connecting a Fly-E3-Pro-v3 via WiFi Annotated](https://github.com/user-attachments/assets/5180d4f8-6ba0-4b47-b812-203bb9b47c5e)
+
+Open the ___mainboard___ directory
 
 
-### Step 9 Setup the Wifi
+![02 Gloomy Andy RRFBuild Releases Mainboard Annotated](https://github.com/user-attachments/assets/e4730631-b4ec-4d61-adb9-86da2945f138)
+
+
+Open the ___fly___ directory
+
+
+![03 Gloomy Andy RRFBuild Releases Fly Annotated](https://github.com/user-attachments/assets/7ac97329-0dd7-4d48-b26d-8609fe7c7b41)
+
+
+Open the ___firmware_e3pro3_f4.bin___ file
+
+
+![05 Gloomy Andy RRFBuild Releases File E3 Pro v3 Annotated](https://github.com/user-attachments/assets/b13e41c4-326d-45a2-a189-f0c92010050d)
+
+
+
+Click the Download icon
+
+
+
+
+
+
+
+
+### Step 5 Obtain the Team Gloomy WiFi firmware for the Fly board
+
+
+### Step 6 Obtain the Duet Web Control firmware for the Fly board
+
+
+### Step 7 Complete the SD Card
+
+
+### Step 8 Connect to the Fly board
+
+
+### Step 9 Flash firmware to the Fly board
+
+
+### Step 10 Setup the Wifi
 
 
 
