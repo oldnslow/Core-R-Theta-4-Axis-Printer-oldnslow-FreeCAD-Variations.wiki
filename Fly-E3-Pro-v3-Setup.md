@@ -218,7 +218,7 @@ Click the Download icon
 ![05 Gloomy Andy RRFBuild Releases File E3 Pro v3 Annotated](https://github.com/user-attachments/assets/b13e41c4-326d-45a2-a189-f0c92010050d)
 
 
-Navigate to C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card and __rename__ firmware_e3pro3_f4.bin to ___firmware.bin___
+Navigate to C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card and __rename__ firmware_e3pro3_f4.bin to ___firmware.bin___ and click __Save__ to download.
 
 
 ![06 Rename and Download firmware bin to SD Card Root Annotated](https://github.com/user-attachments/assets/0d58eb5e-bcd2-4ea6-bf55-f60f943bb31d)
@@ -243,6 +243,9 @@ Navigate to the [Connecting a Fly-E3-Pro-v3 via WiFi in RRF 3.5.0 Onwards](https
 Under ___WiFi firmware preparation___, click the latest stable firmware files link
 
 
+![09 Gloomy Andy RRFBuild Releases WiF Annotated](https://github.com/user-attachments/assets/4c8e6139-2857-4298-8e8b-6a1ac34a5eef)
+
+
 
 Open the WiFi directory
 
@@ -250,7 +253,6 @@ Open the WiFi directory
 
 
 Open the ___WiFiModule_esp32.bin___ file.
-![13 Nav and Down WiFiModule_esp32 bin Annotated](https://github.com/user-attachments/assets/1fe4adc6-b0a3-405b-a6cc-56f377169353)
 
 
 ![11 Gloomy Andy RRFBuild Releases ESP32 Annotated](https://github.com/user-attachments/assets/e0b9a48e-a497-4521-aa98-835cd0409bc5)
@@ -262,6 +264,12 @@ Click the Download icon
 ![12 Gloomy Andy RRFBuild Releases File ESP32 Annotated bin](https://github.com/user-attachments/assets/ccac6933-c528-45a3-9f38-529a69f5a526)
 
 
+
+Navigate to the firmware folder in SD Card directory (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card\firmware) and click __Save__ to download.
+
+![13 Nav and Down WiFiModule_esp32 bin Annotated](https://github.com/user-attachments/assets/1fe4adc6-b0a3-405b-a6cc-56f377169353)
+
+
 Navigate to the firmware folder in SD Card directory (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card\firmware) and confirm WiFiModule_esp32.bin is present in the firmware folder
 
 ![14 Confirm SD Card firmware folder WiFiModule_esp32 bin Annotated](https://github.com/user-attachments/assets/bf246390-58be-42ea-b599-fe144b14efad)
@@ -269,6 +277,71 @@ Navigate to the firmware folder in SD Card directory (C:\My Folder for Core-R-Th
 
 
 ### Step 6 Obtain the Duet Web Control firmware for the Fly board
+
+Navigate to the SD Card root directory __C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card__ and create a directory called ___www___
+
+
+
+![15 Create www Directory on SD Card Annotated](https://github.com/user-attachments/assets/4e5ba38d-7f8c-456b-b92f-1c5c9367be24)
+
+
+
+
+Navigate to the [Connecting a Fly-E3-Pro-v3 via WiFi in RRF 3.5.0 Onwards](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi_3_5.html) page on the Team Gloomy Wiki.
+
+Under ___DWC (DuetWebControl)___, click the The correct version of DWC should be downloaded from link
+
+![16 Team Gloomy Connecting a Fly-E3-Pro-v3 via WiFi Annotated](https://github.com/user-attachments/assets/a436fb0e-6306-4528-bd78-028447561962)
+
+
+
+You should arrive at the Duet 3D DuetWebControl releases page.  No we __do not__ want a Pre-Release!
+
+![17 Duet3D DuetWebControl Releases All Annotated](https://github.com/user-attachments/assets/d4a3913d-0f7e-40e0-a3ff-88fbaadfdbb4)
+
+
+
+Scroll down until you find the ___Latest___ release version that matches the __firmware_e3pro3_f4.bin__ version that you just downloaded and Click __Latest__
+
+
+![18 Duet3D DuetWebControl Releases Latest Annotated](https://github.com/user-attachments/assets/ea2ad254-bd64-4e26-ac27-6d7e10feb024)
+
+
+
+Open the ___DuetWebControl-SD.zip___ file, navigate to the Downloads folder and click Save to download.
+
+
+![19 Download DuetWebContro-SD zip to Download Directory Annotated](https://github.com/user-attachments/assets/a3243ce3-9e16-4a21-9ebb-16452e9d3bd8)
+
+
+
+Navigate to the Downloads folder, select ___DuetWebControl-SD.zip___ and click __Extract All__ 
+
+![20 Navigate to Downloads to Extract Annotated](https://github.com/user-attachments/assets/49397a56-ba9e-4c7e-8f52-62a6dfbd83a7)
+
+
+Click __Browse__ 
+
+![21 Browse in Extract Annotated](https://github.com/user-attachments/assets/a02a1ed8-4003-48da-aecc-f87337f16d45)
+
+
+Navigate to the ___www___ folder in the SD Card folder (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card\www) and click ___Select Folder___
+
+![22 Browse to SD Card www and Select Annotated](https://github.com/user-attachments/assets/898bffe9-57e2-4348-bc94-5a355aeea1b7)
+
+
+
+Click __Extract__
+
+![23 Extract DuetWebControl-SD zip to SD Card www Directory Annotated](https://github.com/user-attachments/assets/b840f8d0-db14-411c-819c-ddaa137b803a)
+
+
+
+
+Navigate to the __www__ folder in SD Card directory (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card\www) and the contents should be as follows
+
+![24 Confirm www Directory Annotated](https://github.com/user-attachments/assets/0f95d12b-a225-40e2-ade7-18c89eacd55b)
+
 
 
 
