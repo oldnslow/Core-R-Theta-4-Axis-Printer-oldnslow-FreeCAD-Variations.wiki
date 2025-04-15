@@ -187,14 +187,8 @@ and finally the antenna
 There are many roamable roads on the way to Rome, the road presented below attempts to follow the [Team Gloomy Wiki](https://teamgloomy.github.io/index.html).  Note that, as we build up the SD Card, the RRF motion control firmware will wind up in a file called firmware.bin ___on the SD card root___ and the ESP32 Wifi firmware will be a file called WiFiModule_esp32.bin in a ___directory called firmware___ on the SD Card root.  Finally the DuetWebControl firmware files go into a directory called www on the SD Card root. 
 
 
-
-
-
-
 Navigate to the [Connecting a Fly-E3-Pro-v3 via WiFi in RRF 3.5.0 Onwards](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi_3_5.html) page on the Team Gloomy Wiki.
 
-
-__RRF Firmware__
 
 Under ___Downloading the board firmware___, click the latest stable firmware files link
 
@@ -215,24 +209,68 @@ Open the ___fly___ directory
 
 Open the ___firmware_e3pro3_f4.bin___ file
 
-
-![05 Gloomy Andy RRFBuild Releases File E3 Pro v3 Annotated](https://github.com/user-attachments/assets/b13e41c4-326d-45a2-a189-f0c92010050d)
+![04 Gloomy Andy RRFBuild Releases E3 Pro v3 Annotated](https://github.com/user-attachments/assets/3304a974-a3dd-4042-af88-d0cd0ae1f01c)
 
 
 
 Click the Download icon
 
+![05 Gloomy Andy RRFBuild Releases File E3 Pro v3 Annotated](https://github.com/user-attachments/assets/b13e41c4-326d-45a2-a189-f0c92010050d)
 
 
+Navigate to C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card and __rename__ firmware_e3pro3_f4.bin to ___firmware.bin___
 
+
+![06 Rename and Download firmware bin to SD Card Root Annotated](https://github.com/user-attachments/assets/0d58eb5e-bcd2-4ea6-bf55-f60f943bb31d)
+
+
+Navigate to the SD Card folder directory root (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card) and confirm firmware.bin is present on the directory root
+
+![07 Confirm SD Card firmware bin Annotated](https://github.com/user-attachments/assets/93331811-7acb-438e-8171-7ef65c064d10)
 
 
 
 
 ### Step 5 Obtain the Team Gloomy WiFi firmware for the Fly board
 
+Navigate to the SD Card root directory __C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card__ and create a directory called ___firmware___
+
+![08 Create firmware Directory on SD Card Annotated](https://github.com/user-attachments/assets/d63815c2-28a7-4153-95b7-924466ac9d36)
+ 
+
+Navigate to the [Connecting a Fly-E3-Pro-v3 via WiFi in RRF 3.5.0 Onwards](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi_3_5.html) page on the Team Gloomy Wiki.
+
+Under ___WiFi firmware preparation___, click the latest stable firmware files link
+
+
+
+Open the WiFi directory
+
+![10 Gloomy Andy RRFBuild Releases WiFi Annotated](https://github.com/user-attachments/assets/9ed6758e-2bd9-4fc1-bad5-989d5537f52e)
+
+
+Open the ___WiFiModule_esp32.bin___ file.
+![13 Nav and Down WiFiModule_esp32 bin Annotated](https://github.com/user-attachments/assets/1fe4adc6-b0a3-405b-a6cc-56f377169353)
+
+
+![11 Gloomy Andy RRFBuild Releases ESP32 Annotated](https://github.com/user-attachments/assets/e0b9a48e-a497-4521-aa98-835cd0409bc5)
+
+
+
+Click the Download icon
+
+![12 Gloomy Andy RRFBuild Releases File ESP32 Annotated bin](https://github.com/user-attachments/assets/ccac6933-c528-45a3-9f38-529a69f5a526)
+
+
+Navigate to the firmware folder in SD Card directory (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card\firmware) and confirm WiFiModule_esp32.bin is present in the firmware folder
+
+![14 Confirm SD Card firmware folder WiFiModule_esp32 bin Annotated](https://github.com/user-attachments/assets/bf246390-58be-42ea-b599-fe144b14efad)
+
+
 
 ### Step 6 Obtain the Duet Web Control firmware for the Fly board
+
+
 
 
 ### Step 7 Complete the SD Card
