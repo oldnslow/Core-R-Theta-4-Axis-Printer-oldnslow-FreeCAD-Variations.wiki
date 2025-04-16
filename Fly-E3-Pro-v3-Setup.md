@@ -349,6 +349,40 @@ Navigate to the __www__ folder in SD Card directory (C:\My Folder for Core-R-The
 ### Step 7 Complete the SD Card
 
 
+Create these folders in the root of the SD Card folder (C:\My Folder for Core-R-Theta-4-Axis-Printer Files\SD Card); ___filaments___; ___gcodes___ and; ___macros___ 
+
+![01 Filaments Gcodes Macros on Root Ann](https://github.com/user-attachments/assets/627a6d55-21a8-4e9e-ac12-b9d5755c3a54)
+
+
+Mount a [suitable micro SD Card](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi_3_5.html#sd-card-specification) on your computer.
+
+Run your SD Card formatting application.  Do not use the default Windows application, SD Card Formatter from the SD Association is strongly recommended and is available to [download here](https://www.sdcard.org/downloads/formatter/).  [Formatting specifications are available from Team Gloomy here](https://teamgloomy.github.io/fly_e3_pro_v3_connected_wifi_3_5.html#formatting) - essentially &le;32 GB and FAT file format.
+
+For these instructions, an 8 GB card is formatted.  Be sure to select the ___Ovewrite Format___ and note that the ___CHS format size adjustment___ option is only available for SD cards of 8 GB and under.  Enter a suitable __Volume label__ for your printer in this example CRT for Core-R-&theta;, FE3V3 Fly E3 Pro v3 and -2 for the second copy.
+
+![02 Format 8GB w CHS Ann](https://github.com/user-attachments/assets/848d839e-89a4-4cf1-bdfe-724563c41cf7)
+
+A successful completion message looks like this and having a spare card or two on hand is recommended.
+
+![03 Format 8GB w CHS Success Ann](https://github.com/user-attachments/assets/fcef9863-eabc-4b64-ae21-5d7c7cdebd1c)
+
+
+
+Copy the ___contents___ of the SD Card folder to your newly formatted micro SD Card.
+
+![04 Files to Copy from SD Card Directory Ann](https://github.com/user-attachments/assets/f2a5cfaa-97af-4f26-936b-49f545cba0da)
+
+
+Navigate to the SD Card and confirm that firmware is present.
+
+![05 Confirm Files on Micro SD Card Ann](https://github.com/user-attachments/assets/ba792968-5d46-44dd-8488-d0ee945bc225)
+
+
+
+
+
+
+
 ### Step 8 Connect to the Fly board
 
 
