@@ -8,8 +8,8 @@ Additional help on the Fly E3 Pro v3 and RepRap Firmware (RRF) is available from
 There are also videos which, although dated and do not exactly match the current process, have useful insights.
 
 [Mellow 3D](https://youtu.be/C30FYN1qxyc?si=SUe-VbWj-v-vDIg4)  
-[Team Gloomy](https://youtu.be/d9TpCkp6qHQ?si=KH-akil8po1uRdMV)   
-[Teaching Tech](https://youtu.be/TAT532vIVzU?si=vEi8Pj4hK_bBLj4P)  
+[Team Gloomy](https://youtu.be/d9TpCkp6qHQ?si=KH-akil8po1uRdMV) - includes Duet Web Control (DWC) overwiew  
+[Teaching Tech](https://youtu.be/TAT532vIVzU?si=vEi8Pj4hK_bBLj4P) - discusses challenges and approaches to sensorless homing 
 
 
 Review the [Getting Started page](https://teamgloomy.github.io/getting_started.html), There are essentially five "firmware" elements required:
